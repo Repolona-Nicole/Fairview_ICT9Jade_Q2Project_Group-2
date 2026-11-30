@@ -4,323 +4,330 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Q2 Project</title>
-
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
     <style>
         :root {
-            --obmc-navy: #1d4370;
-            --obmc-pill-blue: #064789;
-            --obmc-gold: #e5a93c;
-            --obmc-hero-bg: #cfd6de;
+            --obmc-navy: #143a66;
+            --obmc-pill-blue: #084887;
+            --obmc-gold: #d99b26;
+            --obmc-hero-bg: #cfd7e0;
         }
 
         body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #f8f9fa;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #ffffff;
+            color: #111827;
+            margin: 0;
         }
 
- 
-        .top-header {
-            background-color: (--obmc-navy);
+        .top-navbar {
+            background: (135, #102e52 0, #19477a 100);
             padding: 12 0;
         }
 
-        
-        .logo-box {
-            width: 45;
-            height: 45;
+        .logo-pill {
             background-color: #ffffff;
-            color: (--obmc-navy);
-            font-weight: 800;
-            font-size: 0.8;
-            border-radius: 6;
-            display: flex;
+            border-radius: 50;
+            padding: 6 18;
+            display: inline-flex;
             align-items: center;
-            justify-content: center;
-            overflow: hidden;
+            gap: 10;
+            text-decoration: none;
+            box-shadow: 0 4 10 (0, 0, 0, 0.15);
         }
 
-        .logo-box img {
-            width: 100;
-            height: 100;
+        .logo-pill img {
+            height: 36;
+            width: auto;
             object-fit: contain;
         }
 
-     
-        .brand-pill {
-            background-color: #ffffff;
-            color: #000000;
-            font-weight: 800;
-            padding: 6 28;
-            border-radius: 50;
-            letter-spacing: 0.5;
-            font-size: 1.05;
-            display: inline-block;
+        .logo-pill-text {
+            line-height: 1.1;
+            text-align: left;
         }
 
-        
-        .portal-btn {
-            background-color: #ffffff;
+        .logo-pill-title {
+            display: block;
             color: (--obmc-navy);
+            font-weight: 800;
+            font-size: 0.72;
+            letter-spacing: 0.4;
+        }
+
+        .logo-pill-sub {
+            display: block;
+            color: #475569;
             font-weight: 700;
-            padding: 6 24;
-            border-radius: 50;
-            text-decoration: none;
-            transition: 0.2 ease-in-out;
+            font-size: 0.58;
+            letter-spacing: 0.3;
         }
 
-        .portal-btn:hover {
-            background-color: (--obmc-gold);
+        .top-navbar .nav-link {
             color: #ffffff;
-        }
-
-        
-        .sub-navbar {
-            background-color: #ffffff;
-            border-bottom: 2 solid #222222;
-        }
-
-        .sub-navbar .nav-link {
-            color: #111111;
             font-weight: 700;
             text-transform: lowercase;
-            font-size: 1.05;
-            padding: 10 20;
+            font-size: 0.98;
+            padding: 6 14;
+            border-radius: 50;
+            transition: background-color 0.2 ease, color 0.2 ease;
         }
 
-        .sub-navbar .nav-link:hover,
-        .sub-navbar .nav-link.active {
+        .top-navbar .nav-link:hover,
+        .top-navbar .nav-link.active {
+            background-color: (255, 255, 255, 0.18);
+            color: #ffd166;
+        }
+
+        .center-title-banner {
+            background-color: #ffffff;
+            padding: 22 15 18 15;
+            text-align: center;
+            border-bottom: 2 solid #1e293b;
+        }
+
+        .center-title-banner h1 {
+            font-weight: 800;
+            font-size: 1.65;
+            letter-spacing: 1;
+            color: #0f172a;
+            margin-bottom: 4;
+        }
+
+        .center-title-banner .tagline {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.25;
             color: (--obmc-navy);
-            text-decoration: underline;
-            text-underline-offset: 6;
+            font-weight: 700;
+            margin-bottom: 0;
         }
 
-        /* Hero Section */
         .hero-section {
             background-color: (--obmc-hero-bg);
-            padding: 35 0 45 0;
+            padding: 36 0 48 0;
+            text-align: center;
         }
 
-        .hero-image {
-            border-radius: 28;
+        .hero-heading {
+            font-weight: 800;
+            font-size: 1.6;
+            color: #0f172a;
+            margin-bottom: 8;
+        }
+
+        .hero-desc {
+            max-width: 680;
+            margin: 0 auto 24 auto;
+            color: #334155;
+            font-size: 0.98;
+            font-weight: 500;
+        }
+
+        .hero-campus-img {
             width: 100;
             max-height: 460;
             object-fit: cover;
+            border-radius: 28;
+            box-shadow: 0 16 34 (15, 23, 42, 0.16);
+        }
+
+        .watermark-section {
+            position: relative;
+            background-image: 
+                (255, 255, 255, 0.84), (255, 255, 255, 0.88),
+                url('https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1400&q=80');
+            background-size: cover;
+            background-position: center;
+            padding: 45 0 60 0;
+        }
+
+        .welcome-box {
+            max-width: 780;
+            margin: 0 auto 40 auto;
+            text-align: center;
+        }
+
+        .section-divider {
+            border: 0;
+            border-top: 2 solid #1e293b;
+            opacity: 0.85;
+            margin: 32 0 24 0;
+        }
+
+        .pill-nav-btn {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100;
+            background: (90, #064789 0, #145da0 100);
+            color: #ffffff;
+            font-weight: 700;
+            font-size: 1.08;
+            padding: 14 28;
+            border-radius: 50;
+            text-decoration: none;
+            box-shadow: 0 6 16 (6, 71, 137, 0.2);
+            transition: transform 0.2 ease, box-shadow 0.2 ease, background 0.2 ease;
+        }
+
+        .pill-nav-btn:hover {
+            background: (90, #102e52 0, #064789 100);
+            color: #ffffff;
+            transform: (6);
+            box-shadow: 0 10 22 (6, 71, 137, 0.3);
+        }
+
+        .pill-arrow {
+            background-color: (255, 255, 255, 0.2);
+            padding: 2 12;
+            border-radius: 50;
+            font-size: 0.9;
         }
 
         .campuses-table th {
             background-color: (--obmc-navy);
-            color: white;
-        }
-
-        
-        .quick-links-divider {
-            border: 0;
-            border-top: 2 solid #111111;
-            opacity: 1;
-            margin-bottom: 24;
-        }
-
-        .pill-nav-btn {
-            display: block;
-            width: 100;
-            background-color: (--obmc-pill-blue);
             color: #ffffff;
-            font-weight: 700;
-            font-size: 1.1;
-            text-align: left;
-            padding: 12 26;
-            border-radius: 50;
-            text-decoration: none;
-            transition: background-color 0.2 ease, transform 0.15 ease;
-        }
-
-        .pill-nav-btn:hover {
-            background-color: (--obmc-navy);
-            color: #ffffff;
-            transform: (4);
         }
     </style>
 </head>
 <body>
 
- 
-    <header class="top-header shadow-sm">
+    <header class="top-navbar shadow-sm sticky-top">
         <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
-            <div class="d-flex align-items-center gap-3">
-                <div class="logo-box shadow-sm">
-                    <img src="images/logo.png" alt="OBMC">
+            
+            <a href="index.html" class="logo-pill">
+                <img src="images/obmc-60-logo.png" alt="60 Years OBMC">
+                <div class="logo-pill-text">
+                    <span class="logo-pill-title">OPERATION BROTHERHOOD</span>
+                    <span class="logo-pill-title">MONTESSORI CENTER</span>
+                    <span class="logo-pill-sub">A DIAMOND LEGACY OF LEARNING</span>
                 </div>
-                <span class="brand-pill shadow-sm">OB MONTESSORI CENTER</span>
-            </div>
+            </a>
 
-            <a href="page3.html" class="portal-btn shadow-sm">portal</a>
+            <nav>
+                <ul class="nav flex-wrap justify-content-center gap-1">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="page2.html">courses offer</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="page3.html">enroll now</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="page4.html">contact us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="page5.html">info</a>
+                    </li>
+                </ul>
+            </nav>
+
         </div>
     </header>
 
-   
-    <nav class="navbar navbar-expand sub-navbar sticky-top">
+    <section class="center-title-banner">
         <div class="container">
-            <ul class="navbar-nav w-100 flex-wrap justify-content-between text-center">
-                <li class="nav-item">
-                    <a class="nav-link active" href="index.html">home</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="page2.html">courses offer</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="page3.html">enroll now</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="page4.html">contact us</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="page5.html">info</a>
-                </li>
-            </ul>
-        </div>
-    </nav>
-
-
-    <section class="hero-section">
-        <div class="container">
-            <div class="row mb-3">
-                <div class="col-lg-8">
-                    <h1 class="fw-bold text-dark mb-1">A Diamond Legacy of Learning</h1>
-                    <h2 class="h5 fw-semibold text-secondary ms-md-4 mb-2">60 Years of Authentic Montessori Education in the Philippines</h2>
-                    <p class="text-dark ms-md-5 mb-0">
-                        Nurturing independent, globally competitive, and compassionate lifelong learners from Casa to Senior High School.
-                    </p>
-                </div>
-            </div>
-
-            <div class="row">
-                <div class="col-12">
-                    <img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1400&q=80" 
-                         alt="OB Montessori Center Campus Building" 
-                         class="hero-image shadow">
-                </div>
-            </div>
+            <h1>OBMONTESSORI CENTER</h1>
+            <p class="tagline">a diamond legacy of learning</p>
         </div>
     </section>
 
- 
-    <main class="container my-5">
-        <div class="row align-items-center bg-light p-4 rounded-4 shadow-sm">
-            <div class="col-md-7">
-                <h2 class="fw-bold" style="color: #1d4370;">Welcome to OB Montessori Center</h2>
-                <p class="mt-3 text-secondary">
-                    Founded in 1966 by Dr. Preciosa S. Soliven, Operation Brotherhood Montessori Center (OBMC) pioneered the authentic Montessori method in the Philippines. We guide students to discover their full potential through hands-on learning, self-discipline, and respect for community.
+    <section class="hero-section">
+        <div class="container">
+            <h2 class="hero-heading">preparing students for life</h2>
+            <p class="hero-desc">
+                Empowering learners from Casa to Senior High School through authentic Montessori education, independence, and service to the community.
+            </p>
+
+            <img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1400&q=80" 
+                 alt="OB Montessori Center Campus" 
+                 class="hero-campus-img">
+        </div>
+    </section>
+
+    <main class="watermark-section">
+        <div class="container">
+
+            <div class="welcome-box">
+                <h2 class="h3 fw-bold mb-3" style="color: #0f172a;">Welcome to OB Montessori Center</h2>
+                <p class="text-secondary lh-lg mb-4">
+                    Founded in 1966 by Dr. Preciosa S. Soliven, Operation Brotherhood Montessori Center (OBMC) pioneered the authentic Montessori method in the Philippines. Our prepared classrooms foster self-discipline, critical thinking, and lifelong curiosity across five campuses.
                 </p>
-                <div class="mt-4 d-flex gap-2">
-                    <a href="page2.html" class="btn btn-primary px-4" style="background-color: #1d4370; border: none;">Explore Programs</a>
-                    <a href="page3.html" class="btn btn-outline-dark px-4">Apply Online</a>
-                </div>
-            </div>
-            <div class="col-md-5 mt-4 mt-md-0">
-                <div class="p-4 bg-white rounded-3 shadow-sm border-start border-4 border-warning">
-                    <h5 class="fw-bold mb-2">Why Choose OBMC?</h5>
-                    <ul class="mb-0 text-secondary">
-                        <li>Prepared Montessori classroom environments</li>
-                        <li>Holistic academic & character formation</li>
-                        <li>5 accessible campuses across Luzon</li>
-                        <li>Seamless Casa to Senior High progression</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
 
-        
-        <div class="row mt-5 g-4">
-            <div class="col-md-4">
-                <div class="card h-100 border-0 shadow-sm">
-                    <div class="card-body p-4">
-                        <h5 class="card-title fw-bold" style="color: #1d4370;">Independence</h5>
-                        <p class="card-text text-secondary">Students learn at their own pace using specialized Montessori materials designed for self-directed discovery.</p>
-                    </div>
+                <div class="table-responsive rounded-4 shadow-sm bg-white">
+                    <table class="table table-bordered table-hover campuses-table mb-0 text-start">
+                        <thead>
+                            <tr>
+                                <th>Campus</th>
+                                <th>Location</th>
+                                <th>Programs Offered</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="fw-bold" style="color: #143a66;">Greenhills (Main)</td>
+                                <td>San Juan City, Metro Manila</td>
+                                <td>Casa, Primary, Intermediate, JHS, SHS</td>
+                            </tr>
+                            <tr>
+                                <td class="fw-bold" style="color: #143a66;">Fairview</td>
+                                <td>Quezon City, Metro Manila</td>
+                                <td>Casa, Primary, Intermediate, JHS, SHS</td>
+                            </tr>
+                            <tr>
+                                <td class="fw-bold" style="color: #143a66;">Las Piñas</td>
+                                <td>Las Piñas City, Metro Manila</td>
+                                <td>Casa, Primary, Intermediate, JHS, SHS</td>
+                            </tr>
+                            <tr>
+                                <td class="fw-bold" style="color: #143a66;">Sta. Ana</td>
+                                <td>Manila City, Metro Manila</td>
+                                <td>Casa, Primary, Intermediate, JHS, SHS</td>
+                            </tr>
+                            <tr>
+                                <td class="fw-bold" style="color: #143a66;">Angeles</td>
+                                <td>Angeles City, Pampanga</td>
+                                <td>Casa, Primary, Intermediate, JHS, SHS</td>
+                            </tr>
+                        </tbody>
+                    </table>
                 </div>
             </div>
-            <div class="col-md-4">
-                <div class="card h-100 border-0 shadow-sm">
-                    <div class="card-body p-4">
-                        <h5 class="card-title fw-bold" style="color: #1d4370;">Global Excellence</h5>
-                        <p class="card-text text-secondary">Preparing critical thinkers and leaders equipped for top universities locally and around the world.</p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-4">
-                <div class="card h-100 border-0 shadow-sm">
-                    <div class="card-body p-4">
-                        <h5 class="card-title fw-bold" style="color: #1d4370;">Service & Community</h5>
-                        <p class="card-text text-secondary">Rooted in the spirit of Operation Brotherhood, instilling empathy, stewardship, and social responsibility.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
 
-        
-        <div class="mt-5">
-            <h2 class="h4 fw-bold mb-3" style="color: #1d4370;">Our Campuses</h2>
-            <div class="table-responsive shadow-sm rounded">
-                <table class="table table-bordered table-hover campuses-table mb-0 bg-white">
-                    <thead>
-                        <tr>
-                            <th>Campus</th>
-                            <th>Location</th>
-                            <th>Levels Offered</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td class="fw-semibold">Greenhills (Main)</td>
-                            <td>San Juan City, Metro Manila</td>
-                            <td>Casa, Primary, Intermediate, JHS, SHS</td>
-                        </tr>
-                        <tr>
-                            <td class="fw-semibold">Fairview</td>
-                            <td>Quezon City, Metro Manila</td>
-                            <td>Casa, Primary, Intermediate, JHS, SHS</td>
-                        </tr>
-                        <tr>
-                            <td class="fw-semibold">Las Piñas</td>
-                            <td>Las Piñas City, Metro Manila</td>
-                            <td>Casa, Primary, Intermediate, JHS, SHS</td>
-                        </tr>
-                        <tr>
-                            <td class="fw-semibold">Sta. Ana</td>
-                            <td>Manila City, Metro Manila</td>
-                            <td>Casa, Primary, Intermediate, JHS, SHS</td>
-                        </tr>
-                        <tr>
-                            <td class="fw-semibold">Angeles</td>
-                            <td>Angeles City, Pampanga</td>
-                            <td>Casa, Primary, Intermediate, JHS, SHS</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-        </div>
+            <hr class="section-divider">
 
-       
-        <section class="mt-5 pt-4">
-            <hr class="quick-links-divider">
-            <h2 class="h4 fw-bold text-dark ms-2 mb-3">About us</h2>
-            
+            <h3 class="h4 fw-bold ms-2 mb-3" style="color: #0f172a;">About us</h3>
+
             <div class="d-flex flex-column gap-3">
-                <a href="page2.html" class="pill-nav-btn shadow-sm">Courses Offered</a>
-                <a href="page3.html" class="pill-nav-btn shadow-sm">Enroll Now</a>
-                <a href="page4.html" class="pill-nav-btn shadow-sm">Contact Us</a>
-                <a href="page5.html" class="pill-nav-btn shadow-sm">About the Members</a>
+                <a href="page2.html" class="pill-nav-btn">
+                    <span>Courses Offered</span>
+                    <span class="pill-arrow">→</span>
+                </a>
+                <a href="page3.html" class="pill-nav-btn">
+                    <span>Enroll Now</span>
+                    <span class="pill-arrow">→</span>
+                </a>
+                <a href="page4.html" class="pill-nav-btn">
+                    <span>Contact Us</span>
+                    <span class="pill-arrow">→</span>
+                </a>
+                <a href="page5.html" class="pill-nav-btn">
+                    <span>About the Members</span>
+                    <span class="pill-arrow">→</span>
+                </a>
             </div>
-        </section>
+
+        </div>
     </main>
 
-
-    <footer class="text-white text-center py-4 mt-5" style="background-color: #1d4370;">
+    <footer class="text-center py-4 bg-white border-top">
         <div class="container">
-            <p class="mb-1 fw-semibold">Operation Brotherhood Montessori Center</p>
-            <small class="text-light opacity-75">ICT 9 Second Quarter Project | AY 2026–2027</small>
+            <p class="fw-bold mb-1" style="color: #143a66;">Operation Brotherhood Montessori Center</p>
+            <small class="text-secondary">ICT 9 Second Quarter Project | AY 2026–2027</small>
         </div>
     </footer>
 

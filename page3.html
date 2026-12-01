@@ -11,207 +11,191 @@
         body {
             font-family: 'Fredoka', 'Plus Jakarta Sans', sans-serif;
             background-color: #ffffff;
-            color: #111111;
+            color: #1e293b;
             margin: 0;
         }
 
         .top-bar {
-            background-color: #1c4470;
-            padding: 0.7rem 0;
+            background-color: #ffffff;
+            border-bottom: 0.35em solid #0c627a;
+            padding: 0.75em 0;
         }
 
         .logo-pill {
             background-color: #ffffff;
-            border-radius: 3rem;
-            padding: 0.35rem 1.2rem;
+            border-radius: 3em;
+            padding: 0.2em 0.6em;
             display: inline-flex;
             align-items: center;
             text-decoration: none;
         }
 
         .logo-pill img {
-            height: 2.35rem;
+            height: 2.5em;
             width: auto;
             display: block;
             object-fit: contain;
         }
 
-        .top-bar .nav-link {
-            color: #0b192c;
+        .top-bar .nav .nav-link {
+            color: #1e293b;
+            font-family: 'Plus Jakarta Sans', sans-serif;
             font-weight: 700;
-            text-transform: lowercase;
-            font-size: 1rem;
-            padding: 0.35rem 0.85rem;
+            font-size: 0.95em;
+            padding: 0.4em 0.9em;
+            border-bottom: 0.16em solid transparent;
+            transition: color 0.2s ease, border-color 0.2s ease;
         }
 
-        .top-bar .nav-link:hover,
-        .top-bar .nav-link.active {
-            color: #ffffff;
+        .top-bar .nav .nav-link:hover,
+        .top-bar .nav .nav-link.active {
+            color: #0c627a;
+            border-bottom: 0.16em solid #0c627a;
         }
 
         .title-strip {
             background-image:
-                linear-gradient(rgba(255, 255, 255, 0.82), rgba(255, 255, 255, 0.85)),
+                linear-gradient(rgba(255, 255, 255, 0.88), rgba(255, 255, 255, 0.92)),
                 url('https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/9804865a-f6de-47d0-b463-c569491b9621/OBMC+MONTESSORI+FV+1+-+AY+2026+FA.jpg');
             background-size: cover;
             background-position: center;
             text-align: center;
-            padding: 1.1rem 1rem 0.9rem 1rem;
-            border-bottom: 0.14rem solid #111111;
+            padding: 1.6em 1em 1.3em 1em;
+            border-bottom: 0.2em solid #0c627a;
         }
 
         .title-strip h1 {
             font-weight: 700;
-            font-size: 1.45rem;
-            margin-bottom: 0.15rem;
-            color: #111111;
-            letter-spacing: 0.03rem;
+            font-size: 2.1em;
+            margin-bottom: 0.35em;
+            color: #0c627a;
+            letter-spacing: 0.03em;
+        }
+
+        .diamond-accent-line {
+            width: 12em;
+            height: 0.25em;
+            margin: 0.5em auto 0.65em auto;
+            border-radius: 3em;
+            background: linear-gradient(90deg, #0c627a 0%, #f3b62b 50%, #e55342 100%);
         }
 
         .title-strip p {
-            font-size: 1.25rem;
-            font-weight: 600;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 1.15em;
+            font-weight: 800;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
             margin-bottom: 0;
-            color: #111111;
+            color: #0c627a;
         }
 
         .hero-gray-band {
-            background-color: #cfd6de;
-            padding: 2rem 0 2.2rem 0;
+            background: linear-gradient(135deg, rgba(12, 98, 122, 0.14) 0%, rgba(243, 182, 43, 0.16) 55%, rgba(229, 83, 66, 0.12) 100%);
+            padding: 2.2em 0 2.4em 0;
         }
 
         .hero-gray-band h2 {
-            font-size: 1.75rem;
+            font-size: 1.85em;
             font-weight: 700;
-            margin-bottom: 0.6rem;
-            color: #111111;
+            margin-bottom: 0.65em;
+            color: #0c627a;
         }
 
         .hero-gray-band .hero-desc {
-            font-size: 1.05rem;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 1.02em;
             font-weight: 600;
-            color: #111111;
-            margin-bottom: 0;
+            color: #334155;
+            line-height: 1.65;
+            margin-bottom: 1.3em;
+        }
+
+        .hero-underline {
+            width: 75%;
+            height: 0.2em;
+            margin: 0 auto;
+            border-radius: 3em;
+            background: linear-gradient(90deg, #0c627a 0%, #f3b62b 50%, #e55342 100%);
         }
 
         .hero-photo {
             width: 100%;
-            height: 20rem;
+            height: 20em;
             object-fit: cover;
-            border-radius: 1.8rem;
+            border-radius: 1.8em;
+            border: 0.25em solid #ffffff;
+            box-shadow: 0 0.8em 2em rgba(12, 98, 122, 0.18);
             display: block;
         }
 
-        .programs-section {
-            padding: 2.2rem 0 2.5rem 0;
+        .enroll-main {
+            padding: 2.4em 0 2.6em 0;
             background-color: #ffffff;
         }
 
-        .program-card {
-            background-color: #094988;
-            border-radius: 1.6rem;
-            overflow: hidden;
-            color: #ffffff;
-            text-align: center;
-            padding-bottom: 1.3rem;
-            height: 100%;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-        }
-
-        .program-card img {
-            width: 100%;
-            height: 11.5rem;
-            object-fit: cover;
-            display: block;
-        }
-
-        .program-card-body {
-            padding: 1rem 1.2rem 0 1.2rem;
-        }
-
-        .program-card h3 {
-            font-size: 1.25rem;
+        .info-heading {
+            font-size: 1.6em;
             font-weight: 700;
-            margin-bottom: 0.35rem;
-            color: #ffffff;
+            color: #0c627a;
+            margin-bottom: 0.2em;
         }
 
-        .program-card p {
-            font-size: 0.92rem;
+        .info-subheading {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 1.05em;
+            font-weight: 700;
+            color: #e55342;
+            margin-bottom: 0.9em;
+        }
+
+        .info-text {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 0.98em;
             font-weight: 500;
-            margin-bottom: 1rem;
-            color: #e2e8f0;
+            line-height: 1.7;
+            color: #334155;
+            margin-bottom: 1.2em;
         }
 
-        .learn-more-pill {
-            display: inline-block;
-            background-color: #ffffff;
-            color: #094988;
-            font-weight: 700;
-            font-size: 0.9rem;
-            padding: 0.35rem 1.3rem;
-            border-radius: 3rem;
-            text-decoration: none;
-            transition: background-color 0.2s ease, color 0.2s ease;
-        }
-
-        .learn-more-pill:hover {
-            background-color: #cfd6de;
-            color: #111111;
-        }
-
-        .footer-pill {
-            background-color: #36395a;
+        .requirements-card {
+            background: linear-gradient(180deg, #0c627a 0%, #094c5f 100%);
+            border-radius: 1.6em;
+            padding: 1.6em 1.8em;
             color: #ffffff;
-            text-align: center;
-            padding: 0.65rem 1.5rem;
-            border-radius: 3rem;
+            border-bottom: 0.35em solid #f3b62b;
+            box-shadow: 0 0.5em 1.2em rgba(12, 98, 122, 0.16);
+            height: 100%;
+        }
+
+        .requirements-card h3 {
+            font-size: 1.3em;
             font-weight: 700;
-            font-size: 1rem;
-            margin-top: 2rem;
+            text-align: center;
+            margin-bottom: 0.9em;
+            color: #ffffff;
         }
 
-        h2 { 
-            margin: 100px;
-            margin-bottom: 0%;
-            margin-top: 0.5%;
-        }
-
-
-        .content {
-            text-align:left;
-        }
-
-        .two-sides {
-            display: flex;
-            gap: 20px;
-            padding: 8px;
-        }
-
-        .left-side { 
-            flex: 2px;
-        }
-
-        .right-side {
-            flex: 1;
-            border: 2px solid #094988;
-            background-color: #094988;
-            padding:8px;
-            border-radius: 8px;
+        .requirements-list {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 0.98em;
+            font-weight: 600;
+            line-height: 1.75;
+            color: #f1f5f9;
+            padding-left: 1.3em;
+            margin-bottom: 0;
         }
 
         .section-line {
             width: 14em;
-            height: 0.2em;
+            height: 0.22em;
             border-radius: 3em;
             background: linear-gradient(90deg, #0c627a 0%, #f3b62b 50%, #e55342 100%);
-            margin-bottom: 0.75em;
+            margin-bottom: 0.7em;
         }
 
         .steps-heading {
-            font-size: 1.5em;
+            font-size: 1.55em;
             font-weight: 700;
             color: #0c627a;
             margin-bottom: 1.2em;
@@ -229,24 +213,30 @@
             display: flex;
             flex-direction: column;
             align-items: center;
+            transition: transform 0.2s ease;
+        }
+
+        .step-card:hover {
+            transform: scale(1.01);
         }
 
         .step-circle {
-            width: 5em;
-            height: 5em;
+            width: 4.8em;
+            height: 4.8em;
             background-color: #ffffff;
             border-radius: 50%;
-            margin-bottom: 1.1em;
+            margin-bottom: 1em;
             display: flex;
             align-items: center;
             justify-content: center;
             color: #0c627a;
             font-size: 1.3em;
             font-weight: 800;
+            border: 0.2em solid #f3b62b;
         }
 
         .step-card h3 {
-            font-size: 1.15em;
+            font-size: 1.12em;
             font-weight: 700;
             margin-bottom: 0.5em;
             color: #ffffff;
@@ -279,7 +269,7 @@
         .bottom-info-card h3 {
             font-size: 1.3em;
             font-weight: 700;
-            margin-bottom: 0.85em;
+            margin-bottom: 0.8em;
             color: #ffffff;
         }
 
@@ -289,7 +279,7 @@
             font-weight: 500;
             line-height: 1.65;
             color: #f1f5f9;
-            margin-bottom: 1.4em;
+            margin-bottom: 1.2em;
         }
 
         .enroll-cta-pill {
@@ -314,6 +304,18 @@
             transform: scale(1.03);
         }
 
+        .footer-pill {
+            background: linear-gradient(90deg, #0c627a 0%, #147b96 100%);
+            color: #ffffff;
+            text-align: center;
+            padding: 0.8em 1.5em;
+            border-radius: 3em;
+            border-left: 0.45em solid #f3b62b;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 700;
+            font-size: 0.98em;
+            box-shadow: 0 0.35em 0.9em rgba(12, 98, 122, 0.16);
+        }
     </style>
 </head>
 <body>
@@ -328,19 +330,19 @@
             <nav>
                 <ul class="nav flex-wrap justify-content-center">
                     <li class="nav-item">
-                        <a class="nav-link" href="index.html">home</a>
+                        <a class="nav-link" href="index.html">Home</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="page2.html">courses offer</a>
+                        <a class="nav-link" href="page2.html">Courses Offer</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link active" href="page3.html">enroll now</a>
+                        <a class="nav-link active" href="page3.html">Enroll Now</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="page4.html">contact us</a>
+                        <a class="nav-link" href="page4.html">Contact Us</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="page5.html">info</a>
+                        <a class="nav-link" href="page5.html">About Us</a>
                     </li>
                 </ul>
             </nav>
@@ -350,8 +352,9 @@
 
     <section class="title-strip">
         <div class="container">
-            <h1>OB Montessori Center</h1>
-            <p>A Diamond Legacy of Learning</p>
+            <h1>O.B. Montessori Center</h1>
+            <div class="diamond-accent-line"></div>
+            <p>a diamond legacy of learning</p>
         </div>
     </section>
 
@@ -359,94 +362,111 @@
         <div class="container">
             <div class="row align-items-center g-4">
                 <div class="col-md-5 text-center">
-                    <h2>Academic Programs</h2>
+                    <h2>Begin your journey with OBMC!</h2>
                     <p class="hero-desc">
-                        Explore our Montessori curriculum from early childhood to Senior High School.
+                        Join a vibrant learning community dedicated to nurturing independence, curiosity, and lifelong excellence across all five campuses.
                     </p>
+                    <div class="hero-underline"></div>
                 </div>
                 <div class="col-md-7">
                     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5matk3XKMM-cup_Hl0kWGR7xPYDRuKWe1h90h6USzBQ&s" 
                          alt="OB Montessori Center Building" 
                          class="hero-photo">
                 </div>
-               
             </div>
         </div>
     </section>
-    <br>
-    <br>
-<div class="two-sides">
-    <div class="left-side">
-      <h2>Enrollment Information</h2>
-      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem tempore id cumque sit placeat veritatis, rem dolorum maiores? Reprehenderit error quod tempora quas ipsam repellendus et voluptatem vitae nostrum asperiores.</p>
-      </div>
-      <div class= "right-side">
-        <h3>Admission Requirements</h3>
-        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo ratione consectetur vitae doloribus minus tenetur debitis necessitatibus magnam libero fugiat, non beatae dolores ex obcaecati at dolorum blanditiis adipisci quod!</p>
-      </div>
-    </div>
 
-    
-    <div class="section-line"></div>
-    <h2 class="steps-heading">Steps To Enroll</h2> 
-    <div class="row g-3 mb-4"></div>
-    <div class="col-mb-3 col-sm-6">
-        <div class="step-card">
-            <div class="step-circle">01</div>
-            <h3>1. Get enrollment form</h3>
-            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Dolorem, repellat hic quia rerum repellendus nesciunt, perspiciatis soluta corrupti placeat nihil neque perferendis omnis temporibus praesentium magnam a incidunt ducimus quasi?</p>
-        </div>
-    </div>
+    <main class="enroll-main">
+        <div class="container">
 
-     <div class="col-mb-3 col-sm-6">
-        <div class="step-card">
-            <div class="step-circle">02</div>
-            <h3>2. Submit requirements</h3>
-            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Dolorem, repellat hic quia rerum repellendus nesciunt, perspiciatis soluta corrupti placeat nihil neque perferendis omnis temporibus praesentium magnam a incidunt ducimus quasi?</p>
-        </div>
-    </div>
-    
-     <div class="col-mb-3 col-sm-6">
-        <div class="step-card">
-            <div class="step-circle">03</div>
-            <h3>3. Completion of requirements</h3>
-            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Dolorem, repellat hic quia rerum repellendus nesciunt, perspiciatis soluta corrupti placeat nihil neque perferendis omnis temporibus praesentium magnam a incidunt ducimus quasi?</p>
-        </div>
-    </div>
+            <div class="row align-items-center g-4 mb-4">
+                <div class="col-md-7">
+                    <h2 class="info-heading">Enrollment Information</h2>
+                    <p class="info-subheading">Be a part of the OBMC Family!</p>
+                    <p class="info-text">
+                        Admissions are open for incoming Casa, Primary, Intermediate, Junior High School, and Senior High School students for Academic Year 2026–2027. Our admissions team guides every applicant and parent through a smooth, welcoming onboarding experience.
+                    </p>
+                </div>
 
-     <div class="col-mb-3 col-sm-6">
-        <div class="step-card">
-            <div class="step-circle">04</div>
-            <h3>4. Welcome to OBMC!</h3>
-            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Dolorem, repellat hic quia rerum repellendus nesciunt, perspiciatis soluta corrupti placeat nihil neque perferendis omnis temporibus praesentium magnam a incidunt ducimus quasi?</p>
-        </div>
-        </div>
-    </div>
-
-    <div class="row g-4 mb-4">
-        <div class="col-md-6">
-            <div class="bottom-info-card">
-                <div>
-                    <h3>Reminders To Enroll</h3>
-                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Error, nobis voluptate, magni fugiat eveniet accusantium ducimus dolorem beatae possimus quos quibusdam quo iure. Deleniti velit, vitae veritatis illo quos dignissimos.</p>
+                <div class="col-md-5">
+                    <div class="requirements-card">
+                        <h3>Admission Requirements</h3>
+                        <ul class="requirements-list">
+                            <li>Completed Enrollment Form</li>
+                            <li>PSA Birth Certificate</li>
+                            <li>2x2 ID Picture (White Background)</li>
+                            <li>Latest Report Card / Form 138</li>
+                        </ul>
+                    </div>
                 </div>
             </div>
-        </div>
-    </div>
 
-    <div class="col-md-6">
-        <div class="bottom-info-card">
-            <div>
-                <h3>Ready To Enroll</h3>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusamus eum iusto laudantium tenetur, eaque quis consectetur ut laboriosam quibusdam reprehenderit distinctio eligendi omnis, incidunt voluptates quisquam, ad maxime deleniti modi?</p>
+            <div class="section-line"></div>
+            <h2 class="steps-heading">Steps to Enroll</h2>
+
+            <div class="row g-3 mb-4">
+                <div class="col-md-3 col-sm-6">
+                    <div class="step-card">
+                        <div class="step-circle">01</div>
+                        <h3>1. Get Enrollment Form</h3>
+                        <p>Request an application packet online or pick up the official enrollment form at your preferred OBMC campus.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-sm-6">
+                    <div class="step-card">
+                        <div class="step-circle">02</div>
+                        <h3>2. Submit Requirements</h3>
+                        <p>Submit the accomplished form together with your birth certificate, report card, and 2x2 ID photos.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-sm-6">
+                    <div class="step-card">
+                        <div class="step-circle">03</div>
+                        <h3>3. Completion of Requirements</h3>
+                        <p>Complete the scheduled student readiness assessment, family interview, and document verification.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-sm-6">
+                    <div class="step-card">
+                        <div class="step-circle">04</div>
+                        <h3>4. Welcome to OBMC!</h3>
+                        <p>Finalize fee settlement, receive your official class schedule, and begin your Montessori journey.</p>
+                    </div>
+                </div>
             </div>
-            <a href="page4.html" class="enroll-cta-pill">
-                <span>Enroll Now</span>
-                <span>&#8594;</span>
-            </a>
+
+            <div class="row g-4 mb-4">
+                <div class="col-md-6">
+                    <div class="bottom-info-card">
+                        <div>
+                            <h3>Reminders to Enroll</h3>
+                            <p>
+                                Please prepare clear photocopies alongside original documents for verification. Early registration is strongly recommended since class sizes are kept small to preserve personalized Montessori guidance.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="bottom-info-card">
+                        <div>
+                            <h3>Ready to Enroll?</h3>
+                            <p>
+                                Have questions about campus availability, tuition schedules, or grade placement? Connect with our admissions office today to get started.
+                            </p>
+                        </div>
+                        <a href="page4.html" class="enroll-cta-pill">
+                            <span>Enroll Now</span>
+                            <span>&#8594;</span>
+                        </a>
+                    </div>
+                </div>
             </div>
-        </div>
-    </div>
+
             <footer class="footer-pill">
                 Operation Brotherhood Montessori Center | ICT 9 Q2 Project
             </footer>
@@ -456,4 +476,3 @@
 
 </body>
 </html>
-

@@ -11,177 +11,203 @@
         body {
             font-family: 'Fredoka', 'Plus Jakarta Sans', sans-serif;
             background-color: #ffffff;
-            color: #111111;
+            color: #1e293b;
             margin: 0;
         }
 
         .top-bar {
-            background-color: #1c4470;
-            padding: 0.7rem 0;
+            background-color: #ffffff;
+            border-bottom: 0.35em solid #0c627a;
+            padding: 0.75em 0;
         }
 
         .logo-pill {
             background-color: #ffffff;
-            border-radius: 3rem;
-            padding: 0.35rem 1.2rem;
+            border-radius: 3em;
+            padding: 0.2em 0.6em;
             display: inline-flex;
             align-items: center;
             text-decoration: none;
         }
 
         .logo-pill img {
-            height: 2.35rem;
+            height: 2.5em;
             width: auto;
             display: block;
             object-fit: contain;
         }
 
-        .top-bar .nav-link {
-            color: #0b192c;
+        .top-bar .nav .nav-link {
+            color: #1e293b;
+            font-family: 'Plus Jakarta Sans', sans-serif;
             font-weight: 700;
-            text-transform: lowercase;
-            font-size: 1rem;
-            padding: 0.35rem 0.85rem;
+            font-size: 0.95em;
+            padding: 0.4em 0.9em;
+            border-bottom: 0.16em solid transparent;
+            transition: color 0.2s ease, border-color 0.2s ease;
         }
 
-        .top-bar .nav-link:hover,
-        .top-bar .nav-link.active {
-            color: #ffffff;
+        .top-bar .nav .nav-link:hover,
+        .top-bar .nav .nav-link.active {
+            color: #0c627a;
+            border-bottom: 0.16em solid #0c627a;
         }
 
         .title-strip {
             background-color: #ffffff;
             text-align: center;
-            padding: 1.1rem 1rem 0.9rem 1rem;
-            border-bottom: 0.14rem solid #111111;
+            padding: 1.6em 1em 1.3em 1em;
+            border-bottom: 0.2em solid #0c627a;
         }
 
         .title-strip h1 {
             font-weight: 700;
-            font-size: 1.45rem;
-            margin-bottom: 0.15rem;
-            color: #111111;
-            letter-spacing: 0.03rem;
+            font-size: 2.1em;
+            margin-bottom: 0.35em;
+            color: #0c627a;
+            letter-spacing: 0.03em;
+        }
+
+        .diamond-accent-line {
+            width: 12em;
+            height: 0.25em;
+            margin: 0.5em auto 0.65em auto;
+            border-radius: 3em;
+            background: linear-gradient(90deg, #0c627a 0%, #f3b62b 50%, #e55342 100%);
         }
 
         .title-strip p {
-            font-size: 1.25rem;
-            font-weight: 600;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 1.15em;
+            font-weight: 800;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
             margin-bottom: 0;
-            color: #111111;
+            color: #0c627a;
         }
 
         .hero-gray-band {
-            background-color: #cfd6de;
+            background: linear-gradient(135deg, rgba(12, 98, 122, 0.14) 0%, rgba(243, 182, 43, 0.16) 55%, rgba(229, 83, 66, 0.12) 100%);
             text-align: center;
-            padding: 1.6rem 0 2.2rem 0;
+            padding: 2em 0 2.4em 0;
         }
 
         .hero-gray-band h2 {
-            font-size: 1.35rem;
+            font-size: 1.55em;
             font-weight: 700;
-            margin-bottom: 0.45rem;
-            color: #111111;
+            margin-bottom: 0.5em;
+            color: #0c627a;
         }
 
         .hero-gray-band .hero-desc {
-            width: 80%;
-            margin: 0 auto 1.25rem auto;
-            font-size: 1.05rem;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            width: 78%;
+            margin: 0 auto 1.4em auto;
+            font-size: 1.02em;
             font-weight: 600;
-            color: #111111;
+            color: #334155;
+            line-height: 1.6;
         }
 
         .hero-photo {
             width: 100%;
-            height: 27rem;
+            height: 27em;
             object-fit: cover;
-            border-radius: 1.8rem;
+            border-radius: 1.8em;
+            border: 0.25em solid #ffffff;
+            box-shadow: 0 0.8em 2em rgba(12, 98, 122, 0.18);
             display: block;
         }
 
         .lower-watermark-area {
             background-image:
-                linear-gradient(rgba(255, 255, 255, 0.78), rgba(255, 255, 255, 0.82)),
+                linear-gradient(rgba(255, 255, 255, 0.88), rgba(255, 255, 255, 0.92)),
                 url('https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/9804865a-f6de-47d0-b463-c569491b9621/OBMC+MONTESSORI+FV+1+-+AY+2026+FA.jpg');
             background-size: cover;
             background-position: center;
-            padding: 1.5rem 0 2.5rem 0;
+            padding: 2em 0 2.6em 0;
         }
 
         .welcome-part {
             text-align: center;
-            padding: 0.5rem 1rem 3.5rem 1rem;
+            padding: 0.5em 1em 2.8em 1em;
         }
 
         .welcome-part h3 {
-            font-size: 1.2rem;
+            font-size: 1.45em;
             font-weight: 700;
-            margin-bottom: 2.2rem;
-            color: #111111;
+            margin-bottom: 1.25em;
+            color: #0c627a;
         }
 
         .welcome-part p {
+            font-family: 'Plus Jakarta Sans', sans-serif;
             width: 78%;
-            margin: 0 auto;
-            font-size: 1.05rem;
-            font-weight: 600;
-            color: #111111;
+            margin: 0 auto 1.1em auto;
+            font-size: 1em;
+            font-weight: 500;
+            line-height: 1.75;
+            color: #334155;
         }
 
         .thin-divider {
             border: 0;
-            border-top: 0.14rem solid #111111;
+            height: 0.22em;
+            border-radius: 3em;
+            background: linear-gradient(90deg, #0c627a 0%, #f3b62b 50%, #e55342 100%);
             opacity: 1;
-            margin: 0 0 1.4rem 0;
+            margin: 0 0 1.6em 0;
         }
 
         .about-heading {
-            font-size: 1.35rem;
+            font-size: 1.4em;
             font-weight: 700;
-            color: #111111;
-            margin-bottom: 1rem;
-            padding-left: 0.6rem;
+            color: #0c627a;
+            margin-bottom: 1.1em;
+            padding-left: 0.6em;
         }
 
         .blue-pill-link {
             display: block;
             width: 100%;
-            background-color: #094988;
+            background: linear-gradient(90deg, #0c627a 0%, #147b96 100%);
             color: #ffffff;
-            font-size: 1.2rem;
+            font-size: 1.15em;
             font-weight: 700;
             text-decoration: none;
-            padding: 0.75rem 1.8rem;
-            border-radius: 3rem;
-            transition: background-color 0.2s ease;
+            padding: 0.85em 1.8em;
+            border-radius: 3em;
+            border-left: 0.45em solid #f3b62b;
+            box-shadow: 0 0.35em 0.9em rgba(12, 98, 122, 0.16);
+            transition: background 0.2s ease, transform 0.2s ease;
         }
 
         .blue-pill-link:hover {
-            background-color: #1c4470;
+            background: linear-gradient(90deg, #094c5f 0%, #0c627a 100%);
             color: #ffffff;
+            transform: scale(1.01);
         }
 
         .page-footer {
             text-align: center;
-            padding-top: 1.4rem;
-            font-size: 1.25rem;
+            padding-top: 1.8em;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 1em;
             font-weight: 700;
-            color: #111111;
+            color: #0c627a;
         }
-
     </style>
 </head>
 <body>
 
-    <header class="top-bar">
+    <header class="top-bar navbar">
         <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
             
-            <a href="index.html" class="logo-pill">
+            <a href="index.html" class="logo-pill navbar-brand">
                 <img src="https://static1.squarespace.com/static/664c7ae50eea9c731b37e817/t/6a5f8e02ce141d63995e575f/1784647171093/OBMC+-+60TH+LOGO+-+DIAMOND+SLOGAN+-+APPROVED+-+2026+FA_OBMC+-+COLOR+HORIZONTAL.png?format=1500w" alt="OBMC 60th Logo">
             </a>
 
-           <nav>
+            <nav>
                 <ul class="nav flex-wrap justify-content-center">
                     <li class="nav-item">
                         <a class="nav-link active" href="index.html">Home</a>
@@ -206,16 +232,17 @@
 
     <section class="title-strip">
         <div class="container">
-            <h1>OBMONTESSORI CENTER</h1>
+            <h1>O.B. Montessori Center</h1>
+            <div class="diamond-accent-line"></div>
             <p>a diamond legacy of learning</p>
         </div>
     </section>
 
     <section class="hero-gray-band">
         <div class="container">
-            <h2>preparing students for life</h2>
+            <h2>Preparing Students for Life</h2>
             <p class="hero-desc">
-                Nurturing independent, globally competitive, and compassionate learners from Casa to Senior High School.
+                Cultivating self-directed, globally minded, and compassionate young leaders from Casa through Senior High School.
             </p>
 
             <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/affba656-d015-4b96-a8ba-3ef5bbbc2c39/OBMC+MONTESSORI+GH+-+AY+2026+FA.jpg" 
@@ -228,15 +255,21 @@
         <div class="container">
 
             <div class="welcome-part">
-                <h3>Welcome to OB Montessori Center</h3>
+                <h3>Welcome to O.B. Montessori Center</h3>
                 <p>
-                    Founded in 1966 by Dr. Preciosa S. Soliven, Operation Brotherhood Montessori Center pioneers authentic Montessori education in the Philippines across five campuses.
+                    Celebrating six decades of educational excellence, Operation Brotherhood Montessori Center stands as a premier co-educational institution in the Philippines—guiding learners from Pre-K to Grade 12 through a dynamic, globally competitive Montessori curriculum.
+                </p>
+                <p>
+                    Established in 1966 by Dr. Preciosa S. Soliven and inspired by Dr. Maria Montessori's philosophy, our prepared classrooms blend timeless hands-on discovery with modern innovation across five campuses nationwide.
+                </p>
+                <p>
+                    We are dedicated to nurturing resilient, creative, and socially responsible individuals equipped to lead and make a meaningful impact in a rapidly changing world.
                 </p>
             </div>
 
             <hr class="thin-divider">
 
-            <h3 class="about-heading">About us</h3>
+            <h3 class="about-heading">Explore OBMC</h3>
 
             <div class="d-flex flex-column gap-3">
                 <a href="page2.html" class="blue-pill-link">Courses Offered</a>

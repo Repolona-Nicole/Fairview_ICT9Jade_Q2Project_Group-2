@@ -11,166 +11,206 @@
         body {
             font-family: 'Fredoka', 'Plus Jakarta Sans', sans-serif;
             background-color: #ffffff;
-            color: #111111;
+            color: #1e293b;
             margin: 0;
         }
 
         .top-bar {
-            background-color: #1c4470;
-            padding: 0.7rem 0;
+            background-color: #ffffff;
+            border-bottom: 0.35em solid #0c627a;
+            padding: 0.75em 0;
         }
 
         .logo-pill {
             background-color: #ffffff;
-            border-radius: 3rem;
-            padding: 0.35rem 1.2rem;
+            border-radius: 3em;
+            padding: 0.2em 0.6em;
             display: inline-flex;
             align-items: center;
             text-decoration: none;
         }
 
         .logo-pill img {
-            height: 2.35rem;
+            height: 2.5em;
             width: auto;
             display: block;
             object-fit: contain;
         }
 
-        .top-bar .nav-link {
-            color: #0b192c;
+        .top-bar .nav .nav-link {
+            color: #1e293b;
+            font-family: 'Plus Jakarta Sans', sans-serif;
             font-weight: 700;
-            text-transform: lowercase;
-            font-size: 1rem;
-            padding: 0.35rem 0.85rem;
+            font-size: 0.95em;
+            padding: 0.4em 0.9em;
+            border-bottom: 0.16em solid transparent;
+            transition: color 0.2s ease, border-color 0.2s ease;
         }
 
-        .top-bar .nav-link:hover,
-        .top-bar .nav-link.active {
-            color: #ffffff;
+        .top-bar .nav .nav-link:hover,
+        .top-bar .nav .nav-link.active {
+            color: #0c627a;
+            border-bottom: 0.16em solid #0c627a;
         }
 
         .title-strip {
             background-image:
-                linear-gradient(rgba(255, 255, 255, 0.82), rgba(255, 255, 255, 0.85)),
+                linear-gradient(rgba(255, 255, 255, 0.88), rgba(255, 255, 255, 0.92)),
                 url('https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/9804865a-f6de-47d0-b463-c569491b9621/OBMC+MONTESSORI+FV+1+-+AY+2026+FA.jpg');
             background-size: cover;
             background-position: center;
             text-align: center;
-            padding: 1.1rem 1rem 0.9rem 1rem;
-            border-bottom: 0.14rem solid #111111;
+            padding: 1.6em 1em 1.3em 1em;
+            border-bottom: 0.2em solid #0c627a;
         }
 
         .title-strip h1 {
             font-weight: 700;
-            font-size: 1.45rem;
-            margin-bottom: 0.15rem;
-            color: #111111;
-            letter-spacing: 0.03rem;
+            font-size: 2.1em;
+            margin-bottom: 0.35em;
+            color: #0c627a;
+            letter-spacing: 0.03em;
+        }
+
+        .diamond-accent-line {
+            width: 12em;
+            height: 0.25em;
+            margin: 0.5em auto 0.65em auto;
+            border-radius: 3em;
+            background: linear-gradient(90deg, #0c627a 0%, #f3b62b 50%, #e55342 100%);
         }
 
         .title-strip p {
-            font-size: 1.25rem;
-            font-weight: 600;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 1.15em;
+            font-weight: 800;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
             margin-bottom: 0;
-            color: #111111;
+            color: #0c627a;
         }
 
         .hero-gray-band {
-            background-color: #cfd6de;
-            padding: 2rem 0 2.2rem 0;
+            background: linear-gradient(135deg, rgba(12, 98, 122, 0.14) 0%, rgba(243, 182, 43, 0.16) 55%, rgba(229, 83, 66, 0.12) 100%);
+            padding: 2.2em 0 2.4em 0;
         }
 
         .hero-gray-band h2 {
-            font-size: 1.75rem;
+            font-size: 1.85em;
             font-weight: 700;
-            margin-bottom: 0.6rem;
-            color: #111111;
+            margin-bottom: 0.65em;
+            color: #0c627a;
         }
 
         .hero-gray-band .hero-desc {
-            font-size: 1.05rem;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 1.02em;
             font-weight: 600;
-            color: #111111;
+            color: #334155;
+            line-height: 1.65;
             margin-bottom: 0;
         }
 
         .hero-photo {
             width: 100%;
-            height: 20rem;
+            height: 20em;
             object-fit: cover;
-            border-radius: 1.8rem;
+            border-radius: 1.8em;
+            border: 0.25em solid #ffffff;
+            box-shadow: 0 0.8em 2em rgba(12, 98, 122, 0.18);
             display: block;
         }
 
         .programs-section {
-            padding: 2.2rem 0 2.5rem 0;
+            padding: 2.4em 0 2.6em 0;
             background-color: #ffffff;
         }
 
         .program-card {
-            background-color: #094988;
-            border-radius: 1.6rem;
+            background: linear-gradient(180deg, #0c627a 0%, #094c5f 100%);
+            border-radius: 1.6em;
             overflow: hidden;
             color: #ffffff;
             text-align: center;
-            padding-bottom: 1.3rem;
+            padding-bottom: 1.4em;
+            border-bottom: 0.35em solid #f3b62b;
+            box-shadow: 0 0.5em 1.2em rgba(12, 98, 122, 0.16);
             height: 100%;
             display: flex;
             flex-direction: column;
             justify-content: space-between;
+            transition: transform 0.2s ease;
+        }
+
+        .program-card:hover {
+            transform: scale(1.01);
         }
 
         .program-card img {
             width: 100%;
-            height: 11.5rem;
+            height: 11.5em;
             object-fit: cover;
             display: block;
         }
 
         .program-card-body {
-            padding: 1rem 1.2rem 0 1.2rem;
+            padding: 1.1em 1.3em 0 1.3em;
         }
 
         .program-card h3 {
-            font-size: 1.25rem;
+            font-size: 1.3em;
             font-weight: 700;
-            margin-bottom: 0.35rem;
+            margin-bottom: 0.45em;
             color: #ffffff;
         }
 
         .program-card p {
-            font-size: 0.92rem;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 0.92em;
             font-weight: 500;
-            margin-bottom: 1rem;
-            color: #e2e8f0;
+            line-height: 1.55;
+            margin-bottom: 1.1em;
+            color: #f1f5f9;
         }
 
         .learn-more-pill {
             display: inline-block;
             background-color: #ffffff;
-            color: #094988;
+            color: #0c627a;
+            font-family: 'Plus Jakarta Sans', sans-serif;
             font-weight: 700;
-            font-size: 0.9rem;
-            padding: 0.35rem 1.3rem;
-            border-radius: 3rem;
+            font-size: 0.88em;
+            padding: 0.4em 1.4em;
+            border-radius: 3em;
             text-decoration: none;
             transition: background-color 0.2s ease, color 0.2s ease;
         }
 
         .learn-more-pill:hover {
-            background-color: #cfd6de;
-            color: #111111;
+            background-color: #f3b62b;
+            color: #1e293b;
+        }
+
+        .thin-divider {
+            border: 0;
+            height: 0.22em;
+            border-radius: 3em;
+            background: linear-gradient(90deg, #0c627a 0%, #f3b62b 50%, #e55342 100%);
+            opacity: 1;
+            margin: 2.2em 0 1.5em 0;
         }
 
         .footer-pill {
-            background-color: #36395a;
+            background: linear-gradient(90deg, #0c627a 0%, #147b96 100%);
             color: #ffffff;
             text-align: center;
-            padding: 0.65rem 1.5rem;
-            border-radius: 3rem;
+            padding: 0.8em 1.5em;
+            border-radius: 3em;
+            border-left: 0.45em solid #f3b62b;
+            font-family: 'Plus Jakarta Sans', sans-serif;
             font-weight: 700;
-            font-size: 1rem;
-            margin-top: 2rem;
+            font-size: 0.98em;
+            box-shadow: 0 0.35em 0.9em rgba(12, 98, 122, 0.16);
         }
     </style>
 </head>
@@ -186,19 +226,19 @@
             <nav>
                 <ul class="nav flex-wrap justify-content-center">
                     <li class="nav-item">
-                        <a class="nav-link" href="index.html">home</a>
+                        <a class="nav-link" href="index.html">Home</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link active" href="page2.html">courses offer</a>
+                        <a class="nav-link active" href="page2.html">Courses Offer</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="page3.html">enroll now</a>
+                        <a class="nav-link" href="page3.html">Enroll Now</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="page4.html">contact us</a>
+                        <a class="nav-link" href="page4.html">Contact Us</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="page5.html">info</a>
+                        <a class="nav-link" href="page5.html">About Us</a>
                     </li>
                 </ul>
             </nav>
@@ -208,8 +248,9 @@
 
     <section class="title-strip">
         <div class="container">
-            <h1>OB Montessori Center</h1>
-            <p>A Diamond Legacy of Learning</p>
+            <h1>O.B. Montessori Center</h1>
+            <div class="diamond-accent-line"></div>
+            <p>a diamond legacy of learning</p>
         </div>
     </section>
 
@@ -219,7 +260,7 @@
                 <div class="col-md-5 text-center">
                     <h2>Academic Programs</h2>
                     <p class="hero-desc">
-                        Explore our Montessori curriculum from early childhood to Senior High School.
+                        Discover a continuous, learner-centered Montessori pathway designed to build curiosity, independence, and academic mastery from early childhood to Senior High School.
                     </p>
                 </div>
                 <div class="col-md-7">
@@ -238,10 +279,10 @@
                 <div class="col-md-4">
                     <div class="program-card">
                         <div>
-                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0wxeLFfYSdpveOhChbtYgU5SvP827z2VQqaSNWWX-Qw&s=10">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0wxeLFfYSdpveOhChbtYgU5SvP827z2VQqaSNWWX-Qw&s=10" alt="Casa Program">
                             <div class="program-card-body">
                                 <h3>Casa</h3>
-                                <p>Early childhood prepared environment for ages 3 to 5.</p>
+                                <p>A nurturing prepared environment for ages 3 to 5 that cultivates sensory exploration, practical life skills, and joyful independence.</p>
                             </div>
                         </div>
                         <div>
@@ -256,7 +297,7 @@
                             <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7qYx6RmYP9cPLkLT_iIgG48Sahb0qkrZtPk1uglxH9g&s" alt="Primary Program">
                             <div class="program-card-body">
                                 <h3>Primary</h3>
-                                <p>Foundational hands-on learning for Grades 1 to 3.</p>
+                                <p>Hands-on, concrete learning for Grades 1 to 3 that builds strong foundations in literacy, mathematics, science, and social confidence.</p>
                             </div>
                         </div>
                         <div>
@@ -271,7 +312,7 @@
                             <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoC0cXz-3bmFmyFT7Ndyqky8N1mW_zzPm5e-eVZWiH3A&s" alt="Intermediate Program">
                             <div class="program-card-body">
                                 <h3>Intermediate</h3>
-                                <p>Independent inquiry and core mastery for Grades 4 to 6.</p>
+                                <p>Collaborative research and critical inquiry for Grades 4 to 6, empowering learners to connect ideas and take ownership of their studies.</p>
                             </div>
                         </div>
                         <div>
@@ -288,7 +329,7 @@
                             <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9MZ_CWBCmD8wXG7BKGn_evBBvqvI9jV26MtcUJ20rtA&s=10" alt="Junior High School">
                             <div class="program-card-body">
                                 <h3>Junior High School</h3>
-                                <p>Holistic academic rigor and leadership for Grades 7 to 10.</p>
+                                <p>Rigorous interdisciplinary academics, leadership formation, and real-world problem solving tailored for Grades 7 to 10.</p>
                             </div>
                         </div>
                         <div>
@@ -303,7 +344,7 @@
                             <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRL96frRXvlHXDC1yRmZqZ6NSse1MHZhjDOw-WrwDlw_A&s=10" alt="Senior High School">
                             <div class="program-card-body">
                                 <h3>Senior High School</h3>
-                                <p>University-ready academic tracks for Grades 11 and 12.</p>
+                                <p>Specialized academic tracks and mentorship for Grades 11 and 12, equipping graduates for higher education and global careers.</p>
                             </div>
                         </div>
                         <div>
@@ -312,6 +353,8 @@
                     </div>
                 </div>
             </div>
+
+            <hr class="thin-divider">
 
             <footer class="footer-pill">
                 Operation Brotherhood Montessori Center | ICT 9 Q2 Project
@@ -322,6 +365,3 @@
 
 </body>
 </html>
-
-
-       

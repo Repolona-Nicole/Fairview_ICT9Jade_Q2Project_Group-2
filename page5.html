@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -66,39 +66,108 @@
 
         /* TITLE STRIP */
 
-        .title-strip {
+         .top-bar {
             background-color: #ffffff;
+            border-bottom: 0.35em solid #0c627a;
+            padding: 0.75em 0;
+        }
+
+        .logo-pill {
+            background-color: #ffffff;
+            border-radius: 3em;
+            padding: 0.2em 0.6em;
+            display: inline-flex;
+            align-items: center;
+            text-decoration: none;
+        }
+
+        .logo-pill img {
+            height: 2.5em;
+            width: auto;
+            display: block;
+            object-fit: contain;
+        }
+
+       
+
+
+        .title-strip {
+            background-image:
+                linear-gradient(rgba(255, 255, 255, 0.88), rgba(255, 255, 255, 0.92)),
+                url('https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/9804865a-f6de-47d0-b463-c569491b9621/OBMC+MONTESSORI+FV+1+-+AY+2026+FA.jpg');
+            background-size: cover;
+            background-position: center;
             text-align: center;
-            padding: 26px 10px 20px 10px;
-            border-bottom: 3px solid #0c627a;
+            padding: 1.6em 1em 1.3em 1em;
+            border-bottom: 0.2em solid #0c627a;
         }
 
         .title-strip h1 {
             font-weight: 700;
-            font-size: 28px;
-            margin-bottom: 8px;
+            font-size: 2.1em;
+            margin-bottom: 0.35em;
             color: #0c627a;
-            letter-spacing: 1px;
+            letter-spacing: 0.03em;
         }
 
         .diamond-accent-line {
-            width: 128px;
-            height: 4px;
-            margin: 8px auto 10px auto;
-            border-radius: 30px;
+            width: 12em;
+            height: 0.25em;
+            margin: 0.5em auto 0.65em auto;
+            border-radius: 3em;
             background: linear-gradient(90deg, #0c627a 0%, #f3b62b 50%, #e55342 100%);
         }
 
         .title-strip p {
             font-family: 'Plus Jakarta Sans', sans-serif;
-            font-size: 15px;
+            font-size: 1.15em;
             font-weight: 800;
-            letter-spacing: 2px;
+            letter-spacing: 0.12em;
             text-transform: uppercase;
             margin-bottom: 0;
             color: #0c627a;
         }
 
+        .hero-gray-band {
+            background: linear-gradient(135deg, rgba(12, 98, 122, 0.14) 0%, rgba(243, 182, 43, 0.16) 55%, rgba(229, 83, 66, 0.12) 100%);
+            padding: 2.2em 0 2.4em 0;
+        }
+
+        .hero-gray-band h2 {
+            font-size: 1.85em;
+            font-weight: 700;
+            margin-bottom: 0.65em;
+            color: #0c627a;
+        }
+
+        .hero-gray-band .hero-desc {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 1.02em;
+            font-weight: 600;
+            color: #334155;
+            line-height: 1.65;
+            margin-bottom: 1.3em;
+        }
+
+        .hero-underline {
+            width: 75%;
+            height: 0.2em;
+            margin: 0 auto;
+            border-radius: 3em;
+            background: linear-gradient(90deg, #0c627a 0%, #f3b62b 50%, #e55342 100%);
+        }
+
+        .hero-photo {
+            width: 100%;
+            height: 20em;
+            object-fit: cover;
+            border-radius: 1.8em;
+            border: 0.25em solid #ffffff;
+            box-shadow: 0 0.8em 2em rgba(12, 98, 122, 0.18);
+            display: block;
+        }
+
+        
 
         /* LOWER WATERMARK AREA */
 
